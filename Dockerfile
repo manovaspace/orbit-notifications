@@ -1,5 +1,5 @@
 # Standalone image build (GitHub/GHCR) using the committed, checksum-verified module graph.
-FROM golang:1.27.4-alpine AS builder
+FROM golang:1.27.5-alpine AS builder
 RUN apk add --no-cache git ca-certificates
 ENV GOPROXY=https://proxy.golang.org,direct
 WORKDIR /src
@@ -9,7 +9,7 @@ COPY . .
 ARG VERSION=dev
 RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w -X main.version=${VERSION}" -o /notifications ./cmd/notifications
 
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache ca-certificates
 WORKDIR /app
 COPY --from=builder /notifications /app/notifications
