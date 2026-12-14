@@ -1,0 +1,11 @@
+version: 1
+toolchains: [go]
+services:
+  postgres:
+    databases:
+      - { name: notifications_dev }
+  mail: true
+prepare:
+  - go mod download
+env:
+  - { schema: .env.schema.yaml, write: .env }
