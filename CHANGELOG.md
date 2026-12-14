@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.0](https://github.com/manovaspace/orbit-notifications/compare/v0.6.1...v0.7.0) (2026-12-14)
+
+
+### Features
+
+* **setup:** add orbit.yaml and .env.schema.yaml manifests ([#78](https://github.com/manovaspace/orbit-notifications/issues/78)) ([22c6a96](https://github.com/manovaspace/orbit-notifications/commit/22c6a965803a6644183b861a4dbc12c35ff16b96))
+
 ## [0.6.1](https://github.com/manovaspace/orbit-notifications/compare/v0.6.0...v0.6.1) (2026-11-28)
 
 
