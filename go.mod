@@ -5,9 +5,9 @@ go 1.27.5
 require (
 	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/google/uuid v1.6.0
-	github.com/jackc/pgx/v5 v5.13.0
+	github.com/jackc/pgx/v5 v5.14.1
 	github.com/manovaspace/orbit-kit v0.1.4
-	github.com/open-feature/go-sdk v1.20.1
+	github.com/open-feature/go-sdk v1.21.0
 	github.com/pressly/goose/v3 v3.30.2
 	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
@@ -25,7 +25,7 @@ require (
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.33.0 // indirect
 	github.com/jackc/pgpassfile v1.0.0 // indirect
 	github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 // indirect
-	github.com/jackc/puddle/v2 v2.2.3 // indirect
+	github.com/jackc/puddle/v2 v2.2.4 // indirect
 	github.com/klauspost/compress v1.20.5 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
